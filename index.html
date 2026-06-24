@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scholar Hub - Find Scholarships Worldwide</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Scholar Hub</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#scholarships" class="nav-link">Scholarships</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-buttons">
+                <button class="btn-login">Login</button>
+                <button class="btn-signup">Sign Up</button>
+                <div class="profile-actions hidden">
+                    <span class="profile-greeting"></span>
+                    <button class="btn-profile">Profile</button>
+                    <button class="btn-logout">Logout</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Find Scholarships Worldwide — Study with Ease</h1>
+            <p class="hero-subtitle">Discover and apply for scholarships across universities and programs that match your goals.</p>
+            
+            <div class="search-bar">
+                <div class="search-inputs">
+                    <div class="input-group">
+                        <i class="fas fa-globe"></i>
+                        <input type="text" placeholder="Country">
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-graduation-cap"></i>
+                        <input type="text" placeholder="Study Level">
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-book"></i>
+                        <input type="text" placeholder="Field">
+                    </div>
+                </div>
+                <button class="btn-search">Search</button>
+            </div>
+            
+            <div class="cta-buttons">
+                <button class="btn-explore">Explore Scholarships</button>
+                <button class="btn-account">Create a Free Account</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Scholarships Section -->
+    <section id="scholarships" class="scholarships-section">
+        <div class="container">
+            <h2 class="section-title">Top Scholarships Available Now</h2>
+            
+            <div class="scholarships-grid">
+                <!-- Scholarship Card 1 -->
+                <div class="scholarship-card">
+                    <div class="card-header">
+                        <span class="country-flag">🇺🇸</span>
+                    </div>
+                    <h3 class="scholarship-title">Fulbright Scholarship Program</h3>
+                    <p class="issuing-body">U.S. Department of State</p>
+                    <div class="scholarship-details">
+                        <span class="location"><i class="fas fa-map-marker-alt"></i> United States</span>
+                        <span class="deadline"><i class="fas fa-calendar"></i> Oct 15, 2025</span>
+                    </div>
+                    <span class="funding-type">Full Funding</span>
+                    <button class="btn-view-details">View Details</button>
+                </div>
+
+                <!-- Scholarship Card 2 -->
+                <div class="scholarship-card">
+                    <div class="card-header">
+                        <span class="country-flag">🇬🇧</span>
+                    </div>
+                    <h3 class="scholarship-title">Chevening Scholarship</h3>
+                    <p class="issuing-body">UK Foreign, Commonwealth & Development Office</p>
+                    <div class="scholarship-details">
+                        <span class="location"><i class="fas fa-map-marker-alt"></i> United Kingdom</span>
+                        <span class="deadline"><i class="fas fa-calendar"></i> Nov 1, 2025</span>
+                    </div>
+                    <span class="funding-type">Full Funding</span>
+                    <button class="btn-view-details">View Details</button>
+                </div>
+
+                <!-- Scholarship Card 3 -->
+                <div class="scholarship-card">
+                    <div class="card-header">
+                        <span class="country-flag">🇩🇪</span>
+                    </div>
+                    <h3 class="scholarship-title">DAAD Scholarship</h3>
+                    <p class="issuing-body">German Academic Exchange Service</p>
+                    <div class="scholarship-details">
+                        <span class="location"><i class="fas fa-map-marker-alt"></i> Germany</span>
+                        <span class="deadline"><i class="fas fa-calendar"></i> Dec 15, 2025</span>
+                    </div>
+                    <span class="funding-type">Partial Funding</span>
+                    <button class="btn-view-details">View Details</button>
+                </div>
+
+                <!-- Scholarship Card 4 -->
+                <div class="scholarship-card">
+                    <div class="card-header">
+                        <span class="country-flag">🇦🇺</span>
+                    </div>
+                    <h3 class="scholarship-title">Australia Awards Scholarship</h3>
+                    <p class="issuing-body">Australian Government</p>
+                    <div class="scholarship-details">
+                        <span class="location"><i class="fas fa-map-marker-alt"></i> Australia</span>
+                        <span class="deadline"><i class="fas fa-calendar"></i> Jan 31, 2026</span>
+                    </div>
+                    <span class="funding-type">Full Funding</span>
+                    <button class="btn-view-details">View Details</button>
+                </div>
+
+                <!-- Scholarship Card 5 -->
+                <div class="scholarship-card">
+                    <div class="card-header">
+                        <span class="country-flag">🇨🇦</span>
+                    </div>
+                    <h3 class="scholarship-title">Vanier Canada Graduate Scholarship</h3>
+                    <p class="issuing-body">Government of Canada</p>
+                    <div class="scholarship-details">
+                        <span class="location"><i class="fas fa-map-marker-alt"></i> Canada</span>
+                        <span class="deadline"><i class="fas fa-calendar"></i> Feb 15, 2026</span>
+                    </div>
+                    <span class="funding-type">Full Funding</span>
+                    <button class="btn-view-details">View Details</button>
+                </div>
+
+                <!-- Scholarship Card 6 -->
+                <div class="scholarship-card">
+                    <div class="card-header">
+                        <span class="country-flag">🇪🇺</span>
+                    </div>
+                    <h3 class="scholarship-title">Erasmus Mundus Scholarship</h3>
+                    <p class="issuing-body">European Commission</p>
+                    <div class="scholarship-details">
+                        <span class="location"><i class="fas fa-map-marker-alt"></i> European Union</span>
+                        <span class="deadline"><i class="fas fa-calendar"></i> Mar 1, 2026</span>
+                    </div>
+                    <span class="funding-type">Full Funding</span>
+                    <button class="btn-view-details">View Details</button>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <button class="btn-view-all">View All Scholarships</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How Scholar Hub Helps You Succeed</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Search Scholarships</h3>
+                    <p>Browse thousands of scholarships filtered by your preferences and qualifications.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bookmark"></i>
+                    </div>
+                    <h3>Save and Track Opportunities</h3>
+                    <p>Keep all your favorite scholarships organized in one place with personalized tracking.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-paper-plane"></i>
+                    </div>
+                    <h3>Apply with Ease</h3>
+                    <p>Streamline your application process with our intuitive tools and guidance.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <h3>Get Alerts Before Deadlines</h3>
+                    <p>Never miss an opportunity with timely notifications and deadline reminders.</p>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <button class="btn-get-started">Get Started</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">Your Scholarship Journey Starts Here</h2>
+                <p>Scholar Hub helps international students discover funding opportunities, prepare strong applications, and stay on top of deadlines.</p>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <h3>Trusted Matches</h3>
+                        <p>We surface scholarships from universities, governments, and global foundations that fit your profile.</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>Step-by-Step Support</h3>
+                        <p>From search to submission, get guidance on every part of the scholarship application process.</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>Personalized Alerts</h3>
+                        <p>Receive reminders for deadlines and new opportunities that match your study goals.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="blog-section">
+        <div class="container">
+            <h2 class="section-title">Latest Insights</h2>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <h3>How to Find the Best Scholarships</h3>
+                    <p>Learn the smart way to target scholarships that match your field of study and academic profile.</p>
+                </article>
+                <article class="blog-card">
+                    <h3>Top Tips for Winning Applications</h3>
+                    <p>Improve your essays, choose the right referees, and submit stronger supporting documents.</p>
+                </article>
+                <article class="blog-card">
+                    <h3>Preparing for International Study</h3>
+                    <p>Advice on visas, accommodation, and making the most of your scholarship opportunity abroad.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="section-subtitle">Have questions? Reach out for help with scholarships and application support.</p>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Contact Us</h3>
+                    <p>Email: support@scholarhub.com</p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                </div>
+                <form class="contact-form">
+                    <label for="contact-name">Your Name</label>
+                    <input id="contact-name" type="text" placeholder="Enter your name">
+                    <label for="contact-email">Email</label>
+                    <input id="contact-email" type="email" placeholder="Enter your email">
+                    <label for="contact-message">Message</label>
+                    <textarea id="contact-message" rows="4" placeholder="How can we help?"></textarea>
+                    <button type="button" class="btn-submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>© 2026 Scholar Hub. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#blog">Blog</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Authentication Modal -->
+    <div id="auth-modal" class="modal-overlay hidden" aria-hidden="true">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+            <div class="modal-header">
+                <h2 id="auth-modal-title">Login</h2>
+                <button class="modal-close" type="button" aria-label="Close">&times;</button>
+            </div>
+            <div class="auth-toggle">
+                <button type="button" class="toggle-btn active" data-form="login">Login</button>
+                <button type="button" class="toggle-btn" data-form="signup">Sign Up</button>
+            </div>
+            <div class="auth-forms">
+                <form id="login-form" class="auth-form active">
+                    <label for="login-email">Email address</label>
+                    <input id="login-email" type="email" placeholder="you@example.com" required>
+                    <label for="login-password">Password</label>
+                    <input id="login-password" type="password" placeholder="Your password" required>
+                    <button type="submit" class="btn-submit">Login</button>
+                </form>
+                <form id="signup-form" class="auth-form">
+                    <label for="signup-name">Full name</label>
+                    <input id="signup-name" type="text" placeholder="Your full name" required>
+                    <label for="signup-email">Email address</label>
+                    <input id="signup-email" type="email" placeholder="you@example.com" required>
+                    <label for="signup-password">Password</label>
+                    <input id="signup-password" type="password" placeholder="Create a password" required>
+                    <button type="submit" class="btn-submit">Sign Up</button>
+                    <p class="auth-footer">By signing up, you agree to our <button type="button" class="link-button">Terms</button>.</p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="profile-modal" class="modal-overlay hidden" aria-hidden="true">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="profile-modal-title">
+            <div class="modal-header">
+                <h2 id="profile-modal-title">Edit Profile</h2>
+                <button class="profile-modal-close" type="button" aria-label="Close">&times;</button>
+            </div>
+            <div class="auth-forms">
+                <form id="profile-form" class="auth-form active">
+                    <label for="profile-name">Full name</label>
+                    <input id="profile-name" type="text" required>
+                    <label for="profile-email">Email address</label>
+                    <input id="profile-email" type="email" required>
+                    <label for="profile-bio">Bio</label>
+                    <textarea id="profile-bio" rows="4" placeholder="Tell us about yourself"></textarea>
+                    <button type="submit" class="btn-submit">Update Profile</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
